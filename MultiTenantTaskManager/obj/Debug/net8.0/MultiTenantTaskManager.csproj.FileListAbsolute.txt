@@ -165,11 +165,6 @@ C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\Multi
 C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\MultiTenantTaskManager.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\staticwebassets.development.json
-C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\staticwebassets\msbuild.MultiTenantTaskManager.Microsoft.AspNetCore.StaticWebAssets.props
-C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\staticwebassets\msbuild.build.MultiTenantTaskManager.props
-C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MultiTenantTaskManager.props
-C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MultiTenantTaskManager.props
-C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\staticwebassets.pack.json
 C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\scopedcss\bundle\MultiTenantTaskManager.styles.css
 C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\MultiTen.A7FF2DA8.Up2Date
 C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\MultiTenantTaskManager.dll
@@ -177,3 +172,11 @@ C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\refin
 C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\MultiTenantTaskManager.pdb
 C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\MultiTenantTaskManager.genruntimeconfig.cache
 C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\ref\MultiTenantTaskManager.dll
+C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\bin\Debug\net8.0\MultiTenantTaskManager.staticwebassets.endpoints.json
+C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\zlams\source\Multi Tenant\MultiTenantTaskManager\obj\Debug\net8.0\swae.build.ex.cache

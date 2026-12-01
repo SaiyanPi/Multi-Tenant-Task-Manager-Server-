@@ -58,13 +58,13 @@ public class AccountController : ControllerBase
         return RegisterUserWithRole(model, AppRoles.SpecialMember);
     }
 
-    [HttpPost("register")]
+    [HttpPost("register-member")]
     public Task<IActionResult> Register([FromBody] RegisterDto model)
     {
         return RegisterUserWithRole(model, AppRoles.Member);
     }
 
-    // [HttpPost("register")]
+    [HttpPost]
     public async Task<IActionResult> RegisterUserWithRole([FromBody] RegisterDto model, string roleName)
     {
         if (ModelState.IsValid)
